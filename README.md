@@ -10,7 +10,7 @@ Get `virtuaracing.zip` from [Releases](../../releases/latest).
 
 ## Bring your own ROMs
 
-WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files, as the MAME `vr` set, plus the Model 1 I/O board's `epr-14869.25` (MAME's `model1io`), dumped from a board you own.
+WiiRevs doesn't include or link to any game ROMs. You need the game's ROM files, as the MAME `vr` set, plus the Model 1 I/O board's `epr-14869.25` (MAME's `model1io`), dumped from a board you own. [ROMS.md](ROMS.md) lists them with their checksums.
 
 ## Install
 
