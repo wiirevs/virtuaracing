@@ -25,7 +25,7 @@ The game checks its files when it starts and says which are missing.
 
 ## Controls
 
-Hold the Wii Remote sideways, D-pad on the left. Tilt it (or press the D-pad up and down) to steer, 1 accelerates, 2 brakes, the D-pad's right and left shift up and down, A changes the view, + starts, - inserts a coin. A GameCube controller or a Classic Controller steers with the stick: A and B accelerate and brake, R and L shift, X changes the view. HOME (Z on the GameCube controller) opens the menu: controls, picture, volume, free play and the arcade's own Test Mode.
+Hold the Wii Remote sideways, D-pad on the left. Tilt it (or press the D-pad up and down) to steer, 1 accelerates, 2 brakes, the D-pad's right and left shift up and down, A changes the view, + starts, - inserts a coin. A GameCube controller or a Classic Controller steers with the stick: A and B accelerate and brake, R and L shift, X changes the view. HOME (Z on the GameCube controller) opens the menu: controls, picture, picture width (Full for flat screens, CRT to keep the sides on a CRT), volume, free play and the arcade's own Test Mode.
 
 ## Feedback
 
