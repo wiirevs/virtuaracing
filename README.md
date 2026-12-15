@@ -27,6 +27,10 @@ The game checks its files when it starts and says which are missing.
 
 Hold the Wii Remote sideways, D-pad on the left. Tilt it (or press the D-pad up and down) to steer, 1 accelerates, 2 brakes, the D-pad's right and left shift up and down, A changes the view, + starts, - inserts a coin. A GameCube controller or a Classic Controller steers with the stick: A and B accelerate and brake, R and L shift, X changes the view. HOME (Z on the GameCube controller) opens the menu: controls, picture, picture width (Full for flat screens, CRT to keep the sides on a CRT), volume, free play and the arcade's own Test Mode.
 
+## Don't redistribute or repackage
+
+Only download WiiRevs releases from this repo's [Releases](../../releases/latest) page or via the [WiiRevs Pit Lane](https://github.com/wiirevs/pitlane) app. The files can't be redistributed or repackaged, so don't share copies, put them in other packs, collections or channel/forwarder injects, or modify the release. We can only help with official releases installed as described above, and a copy from elsewhere may be an old release whose bugs are fixed in the latest release.
+
 ## Feedback
 
 Found a problem or have a question? Use [Issues](../../issues) or [Discussions](../../discussions).
